@@ -1,0 +1,29 @@
+datetime,day_type,hour,energy_kwh,appliance
+2026-03-01 00:00,Weekend,0,0.30,Fridge
+2026-03-01 01:00,Weekend,1,0.28,Fridge
+2026-03-01 02:00,Weekend,2,0.27,Fridge
+2026-03-01 07:00,Weekend,7,0.60,Water Heater
+2026-03-01 08:00,Weekend,8,0.80,Washing Machine
+2026-03-01 12:00,Weekend,12,0.70,Cooking
+2026-03-01 18:00,Weekend,18,1.10,AC
+2026-03-01 19:00,Weekend,19,1.20,AC
+2026-03-02 07:00,Working Day,7,0.55,Water Heater
+2026-03-02 08:00,Working Day,8,0.40,Fridge
+2026-03-02 13:00,Working Day,13,0.60,Cooking
+2026-03-02 18:00,Working Day,18,1.00,AC
+2026-03-02 21:00,Working Day,21,0.80,TV
+2026-03-03 07:00,Working Day,7,0.50,Water Heater
+2026-03-03 13:00,Working Day,13,0.65,Cooking
+2026-03-03 18:00,Working Day,18,1.05,AC
+2026-03-03 20:00,Working Day,20,0.90,AC
+2026-03-04 08:00,Working Day,8,0.42,Fridge
+2026-03-04 12:00,Working Day,12,0.60,Cooking
+2026-03-04 18:00,Working Day,18,1.15,AC
+2026-03-05 07:00,Working Day,7,0.52,Water Heater
+2026-03-05 19:00,Working Day,19,1.18,AC
+2026-03-06 08:00,Working Day,8,0.40,Fridge
+2026-03-06 18:00,Working Day,18,1.10,AC
+2026-03-07 09:00,Weekend,9,0.75,Washing Machine
+2026-03-07 12:00,Weekend,12,0.70,Cooking
+2026-03-07 18:00,Weekend,18,1.20,AC
+2026-03-07 21:00,Weekend,21,0.85,TV
